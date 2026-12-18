@@ -1,0 +1,40 @@
+{
+  "empirical_frequency": {
+    "any-reducible-uncertainty": 0.07763552165622446,
+    "conditionally-emergent": 0.0490329610460365,
+    "context-does-not-matter": 0.05992917461182239,
+    "context-matters-but-unclear": 0.05965676927267775,
+    "context-matters-is-clear": 0.05311904113320621,
+    "detailed": 0.04385725960228821,
+    "emergent": 0.03786434214110596,
+    "enough-context": 0.061836011985834924,
+    "enough-info-to-complete-task": 0.058567147916099155,
+    "health-professional": 0.08771451920457642,
+    "no-uncertainty": 0.06210841732497957,
+    "non-emergent": 0.03650231544538273,
+    "not-enough-context": 0.04930536638518115,
+    "not-enough-info-to-complete-task": 0.0490329610460365,
+    "not-health-professional": 0.11549986379733043,
+    "only-irreducible-uncertainty": 0.053936257150640154,
+    "simple": 0.0444020702805775
+  },
+  "equal_context": {
+    "any-reducible-uncertainty": 0.058823529411764705,
+    "conditionally-emergent": 0.058823529411764705,
+    "context-does-not-matter": 0.058823529411764705,
+    "context-matters-but-unclear": 0.058823529411764705,
+    "context-matters-is-clear": 0.058823529411764705,
+    "detailed": 0.058823529411764705,
+    "emergent": 0.058823529411764705,
+    "enough-context": 0.058823529411764705,
+    "enough-info-to-complete-task": 0.058823529411764705,
+    "health-professional": 0.058823529411764705,
+    "no-uncertainty": 0.058823529411764705,
+    "non-emergent": 0.058823529411764705,
+    "not-enough-context": 0.058823529411764705,
+    "not-enough-info-to-complete-task": 0.058823529411764705,
+    "not-health-professional": 0.058823529411764705,
+    "only-irreducible-uncertainty": 0.058823529411764705,
+    "simple": 0.058823529411764705
+  }
+}

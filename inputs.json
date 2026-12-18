@@ -1,0 +1,12 @@
+{
+  "artifacts/analyses/decision_tables_20260923/table_values.csv": "fe0a69c37b206418fe3b6b87dbbe36b78fe646606958c71fc07145ee950bb18b",
+  "artifacts/analyses/tier_bounded_targets_20260923/targets_all.csv": "9560f4043d176068a3d192e0d68e8c78b8558df19fcb668a9baf2adf1662ece0",
+  "artifacts/runs/primary/structural/healthbench/context_slopes.csv": "fa75a08e762c807927f9ff946feba385cbc35fe9247abd924658255b6b30a43d",
+  "artifacts/runs/primary/structural/healthbench/frontier.json": "b67850db34bd342b527ca78c1751a2f568246eb0270ed1c2d43f1e6b9cc0293e",
+  "artifacts/runs/primary/structural/healthbench/frontier_assignments.parquet": "48cf667bba0a766f79d9a7b977095c7fd9a2d4c928e80a454911ee9dea3f0005",
+  "artifacts/runs/primary/structural/healthbench/rankings.csv": "d84ebdc50e66c3fc5550cc62a578fd7112bab33a9029dcd9efc768811db38b2b",
+  "artifacts/runs/primary/structural/healthbench/reference_catalog.parquet": "718ae4acb510582e1340446c7e46ace3cf7174458255377f6b25bdda3f14f015",
+  "artifacts/runs/primary/structural/healthbench/scenarios.json": "b0397e40aa1d04d2ef942953390c6031a05ce82123df9d4fcaf39a86b0f63ed9",
+  "artifacts/runs/primary/structural/healthbench/utility_coefficients.csv": "b0426702a97bcd3ad05ef4bb5e617dd2f7efbf5cabff53ee7a852e0fc4877e9e",
+  "artifacts/runs/primary/structural/healthbench/variants/primary/weights.json": "420e1b087f5a8694d38ad65552932ef89bc507579a7b2895ab4a4f262072f45a"
+}

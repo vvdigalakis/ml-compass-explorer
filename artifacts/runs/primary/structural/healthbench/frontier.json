@@ -1,0 +1,103 @@
+{
+  "diagnostics": {
+    "a": [
+      0.634121313484564,
+      0.3658786865154359
+    ],
+    "b": 1.05281391651681,
+    "b_at_boundary": false,
+    "b_label": "frontier curvature parameter",
+    "b_profile_min_relative_increase": 0.9041710384400242,
+    "b_weakly_identified": false,
+    "c0": 2.317140572118001,
+    "capability_columns": [
+      "C1",
+      "C2"
+    ],
+    "capability_validation_num_tiers": 5,
+    "cost_input_column": "deployment_cost",
+    "cost_log_rmse": 0.25410333374802246,
+    "cost_normalization": "training-catalog maximum",
+    "cost_rmse": 0.11262736433213179,
+    "curvature_estimated": true,
+    "d": 0.460034985321288,
+    "d_at_boundary": false,
+    "envelope_loss": 0.10396258451222264,
+    "heldout_models_used": false,
+    "lambda_l": [
+      0.14021183043596752,
+      0.20943822829965328,
+      0.24003780083265144,
+      0.2927841488952786,
+      0.37664315029558554,
+      0.40084419765743207,
+      0.5927060380426855,
+      0.7123277805991961
+    ],
+    "lambda_t": [
+      0.24003780083265144,
+      0.37664315029558554,
+      0.40084419765743207,
+      0.5927060380426855,
+      0.7123277805991961
+    ],
+    "loo_error_mean": 0.04563149481084901,
+    "loo_error_se": 0.006803806520484062,
+    "mae": 0.05977165878884892,
+    "max_constraint_violation": 0.0,
+    "max_envelope_slack": 0.18633924519647105,
+    "natural_num_tiers": 8,
+    "pareto_mae": 0.04709172240366108,
+    "pareto_rmse": 0.0724563656017052,
+    "pilot_or_assessment_columns_used": false,
+    "price_alignment": {
+      "pearson": 0.9072749492261005,
+      "spearman": 0.9999999999999999
+    },
+    "primary_merging": "adjacent natural layers pooled by equal isotonic median normalized API cost",
+    "primary_num_tiers": 5,
+    "pseudo_bic": -146.88899791961066,
+    "response_signals_in_x": true,
+    "rmse": 0.08051283200011493,
+    "selected_num_tiers": 5,
+    "selection_elbow_counts": {
+      "envelope_loss": 5,
+      "loo_error_mean": 6,
+      "pseudo_bic": 5
+    },
+    "selection_elbow_disagreement": 1,
+    "selection_one_se_k": 7,
+    "selection_one_se_threshold": 0.033439533570067646,
+    "selection_overridden": false,
+    "selection_rule": "median consensus of normalized diminishing-return elbows for envelope loss, full-pipeline LOO error, and pseudo-BIC",
+    "single_dimension_note": null,
+    "total_frontier_slack": 1.9724647400320143,
+    "training_model_count": 33
+  },
+  "parameters": {
+    "a": [
+      0.634121313484564,
+      0.3658786865154359
+    ],
+    "b": 1.05281391651681,
+    "c0": 2.317140572118001,
+    "d": 0.460034985321288,
+    "lambda_l": [
+      0.14021183043596752,
+      0.20943822829965328,
+      0.24003780083265144,
+      0.2927841488952786,
+      0.37664315029558554,
+      0.40084419765743207,
+      0.5927060380426855,
+      0.7123277805991961
+    ],
+    "lambda_t": [
+      0.24003780083265144,
+      0.37664315029558554,
+      0.40084419765743207,
+      0.5927060380426855,
+      0.7123277805991961
+    ]
+  }
+}
